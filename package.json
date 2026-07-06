@@ -1,5 +1,6 @@
 {
   "name": "api-college-graphql",
+  "type": "module",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -22,8 +23,11 @@
     }
   },
   "dependencies": {
+    "@graphql-tools/graphql-file-loader": "^8.0.14",
+    "@graphql-tools/load": "^8.0.14",
+    "@graphql-tools/merge": "^9.0.19",
     "apollo-log": "^0.2.0",
-    "apollo-server": "^2.18.2",
+    "apollo-server": "^3.13.0",
     "env-cmd": "^10.1.0",
     "eslint": "^7.10.0",
     "graphql": "^15.3.0",
